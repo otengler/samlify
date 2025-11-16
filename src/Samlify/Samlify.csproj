@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Samlify</RootNamespace>
+    <AssemblyName>Samlify</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Samlify Contributors</Authors>
+    <Description>.NET Core port of samlify - A highly configurable SAML 2.0 library for implementing SSO and SLO</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/otengler/samlify</RepositoryUrl>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only standard .NET Core components -->
+  </ItemGroup>
+
+</Project>
